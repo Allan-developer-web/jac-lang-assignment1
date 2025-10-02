@@ -31,7 +31,7 @@ play: Handles player input, evaluates results, and spawns the next round.
 Entry Point:
 with entry:__main__ spawns the game walker to start the CLI session.
 
-Requirements
+## Requirements
 
 Jac Language installed and working.
 
@@ -42,7 +42,7 @@ Terminal/CLI access to run Jac scripts.
 No external libraries are required for this basic version.
 
 ## How to Run
-
+Clone the repo to your machine: git clone https://github.com/Allan-developer-web/jac-lang-assignment1.git
 Open a terminal and navigate to the folder containing rock_paper_scissors.jac.
 
 cd path/to/your/game
