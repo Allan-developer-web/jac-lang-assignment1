@@ -14,7 +14,7 @@ Continuous play — after each round, a new round starts automatically.
 
 Uses Jac constructs: walker, node, can <ability> with <node> entry, [root --> (?node)], [-->].
 
-Game Structure
+### Game Structure
 
 Walker:
 RPSGame handles the game logic and stores the player's choice.
@@ -43,17 +43,17 @@ No external libraries are required for this basic version.
 
 ## How to Run
 Clone the repo to your machine: git clone https://github.com/Allan-developer-web/jac-lang-assignment1.git
-Open a terminal and navigate to the folder containing rock_paper_scissors.jac.
+#### Open a terminal and navigate to the folder containing rock_paper_scissors.jac.
 
 cd path/to/your/game
 
 
-Run the Jac script:
+#### Run the Jac script:
 
 jac run rock_paper_scissors.jac
 
 
-The game will prompt you:
+#### The game will prompt you:
 
 Choose rock, paper, or scissors:
 
@@ -70,7 +70,7 @@ The game will display the computer's choice and the result:
 
 The game will automatically start the next round. To stop, close the terminal or press Ctrl+C.
 
-Example Gameplay
+##### Example Gameplay
 Choose rock, paper, or scissors: rock
 Computer chose scissors
 You win!
@@ -102,7 +102,7 @@ The design uses Jac’s walker/node/abilities pattern, making it easy to expand.
 
 # Here’s a step-by-step explanation of how to run your AI-Enhanced Rock-Paper-Scissors game in Jac/byLLM.jac:
 
-1️⃣ Prerequisites
+## 1️⃣ Prerequisites
 
 Before running the game, ensure:
 
@@ -115,7 +115,7 @@ LiteLLM / byLLM is installed via pip:
 pip install byllm
 
 
-Valid Gemini API key for AI hints:
+### Valid Gemini API key for AI hints:
 
 Generate your key from Google Generative AI API
 .
@@ -134,13 +134,13 @@ export GEMINI_API_KEY="YOUR_API_KEY_HERE"
 
 Replace "YOUR_API_KEY_HERE" with your actual API key. Restart the terminal after setting it.
 
-2️⃣ Save the Jac Script
+## 2️⃣ Save the Jac Script
 
 Save your script as a file, e.g.:
 
 byLLM.jac
 
-3️⃣ Run the Game in Terminal / CLI
+## 3️⃣ Run the Game in Terminal / CLI
 
 Navigate to the folder containing your .jac file:
 
@@ -151,7 +151,7 @@ Run the game using Jac:
 
 jac run rock_paper_scissors_ai.jac
 
-4️⃣ How the Game Works
+## 4️⃣ How the Game Works
 
 The game initializes the RPSGame walker.
 
@@ -183,7 +183,7 @@ A new round is automatically spawned for continuous play.
 
 Stop the game by pressing Ctrl+C in the terminal.
 
-5️⃣ Notes & Tips
+## 5️⃣ Notes & Tips
 
 API Key Required: Without a valid API key, give_hint() will fail. If you don’t want AI hints, you can replace give_hint() with a static message.
 
