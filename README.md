@@ -138,7 +138,7 @@ Replace "YOUR_API_KEY_HERE" with your actual API key. Restart the terminal after
 
 Save your script as a file, e.g.:
 
-rock_paper_scissors_ai.jac
+byLLM.jac
 
 3️⃣ Run the Game in Terminal / CLI
 
